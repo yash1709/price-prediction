@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "last_run_utc": "2026-12-03T13:38:11+00:00",
+  "last_run_utc": "2026-12-04T19:48:59+00:00",
   "as_of_date": "2026-12-03",
   "symbols_requested": 200,
   "symbols_ok": 200,
   "failed": [],
   "n_failed": 0,
-  "new_forecasts": 400,
-  "new_outcomes": 600,
+  "new_forecasts": 0,
+  "new_outcomes": 0,
   "forecasts_total": 13600,
   "outcomes_total": 12800,
   "point_forecast": "no change (latest close); ranges are the validated product",
@@ -50,5 +50,5 @@
     "inside80_pct": 80,
     "inside95_pct": 95
   },
-  "runtime_seconds": 113.0
+  "runtime_seconds": 103.0
 }
